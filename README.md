@@ -128,7 +128,7 @@ Open a Pull Request
 
 👨‍💻 Author
 
-Developed by Manish Giri
+Developed by Harekrishna
 
 📜 License
 
